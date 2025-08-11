@@ -1,0 +1,14 @@
+{
+  "name": "Scrim-s01uabe",
+  "description": "https://scrimba.com/frontend-path-c0j/~04n/s07d0vn5tp/head",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vite": "latest"
+  },
+  "devDependencies": {}
+}
